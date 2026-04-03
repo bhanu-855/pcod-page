@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Page</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        
+        .header {
+            text-align: center;
+            background-color: #6c63ff;
+            color: white;
+            padding: 40px 0;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+        }
+
+        
+        .search-container {
+            width: 60%;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .search-container input[type="text"] {
+            width: 70%;
+            padding: 12px;
+            font-size: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-right: 10px;
+        }
+
+        .search-container button {
+            padding: 12px 20px;
+            font-size: 1rem;
+            background-color: #6c63ff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .search-container button:hover {
+            background-color: #5a54e0;
+        }
+
+        
+        .results {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .results h2 {
+            color: #6c63ff;
+        }
+
+        .result-item {
+            background-color: white;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .result-item h3 {
+            color: #6c63ff;
+        }
+
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>Search Page</h1>
+        <p>Search for information on PCOD or any related topics</p>
+    </header>
+
+    <div class="search-container">
+        <h2>Search for Answers</h2>
+        <form action="#" method="GET">
+            <input type="text" id="searchQuery" name="searchQuery" placeholder="Enter search term..." required>
+            <button type="submit">Search</button>
+        </form>
+    </div>
+
+    <section class="results">
+        <h2>Search Results:</h2>
+
+        <!-- Example of search result item -->
+        <div class="result-item">
+            <h3>What is PCOD?</h3>
+            <p>Learn about Polycystic Ovarian Disease, its symptoms, causes, and treatments.</p>
+        </div>
+
+        <div class="result-item">
+            <h3>PCOD Symptoms and Signs</h3>
+            <p>Discover the common symptoms of PCOD, including irregular periods and excessive hair growth.</p>
+        </div>
+
+        <div class="result-item">
+            <h3>How to Manage PCOD</h3>
+            <p>Tips on lifestyle changes and treatments to manage the effects of PCOD.</p>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 PCOD Search | All Rights Reserved</p>
+    </footer>
+</body>
+</html>

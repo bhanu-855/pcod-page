@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web IoT Bootcamp</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+ 
+        .main {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                        url('https://png.pngtree.com/thumb_back/fw800/background/20231220/pngtree-women-doctor-on-blur-hospital-background-image_15519143.jpg') no-repeat center center/cover;
+            height: 100vh;
+            position: relative;
+            color: #fff;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: orange;
+        }
+
+        .menu ul {
+            list-style: none;
+            display: flex;
+        }
+
+        .menu ul li {
+            margin: 0 15px;
+        }
+
+        .menu ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 16px;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .menu ul li a:hover {
+            color: orange;
+        }
+
+        .search {
+            display: flex;
+            align-items: center;
+        }
+
+        .srch {
+            width: 200px;
+            padding: 10px;
+            border: 1px solid orange;
+            border-right: none;
+            border-radius: 5px 0 0 5px;
+            outline: none;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background-color: orange;
+            border: none;
+            border-radius: 0 5px 5px 0;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #ff9900;
+        }
+
+        .content {
+            position: absolute;
+            top: 15%;
+            left: 10%;
+            width: 50%;
+        }
+
+        .content h1 {
+            font-size: 50px;
+            letter-spacing: 2px;
+        }
+
+        .content span {
+            color: aqua;
+        }
+
+        .content p {
+            font-size: 18px;
+            margin: 20px 0;
+            line-height: 1.6;
+        }
+
+        .cn {
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .cn a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .cn:hover {
+            background-color: #ff9900;
+        }
+
+        .form-container {
+            position: absolute;
+            top: 20%;
+            right: 10%;
+            width: 300px;
+        }
+
+        .form {
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            border-radius: 10px;
+            display: none;
+        }
+
+        .form.active {
+            display: block;
+        }
+
+        .form h2 {
+            color: orange;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            background: transparent;
+            border: 1px solid orange;
+            border-radius: 5px;
+            color: white;
+            outline: none;
+        }
+
+        .form .btnn {
+            width: 100%;
+            background-color: orange;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .form .btnn:hover {
+            background-color: #ff9900;
+        }
+
+        .form .link {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .form .link a {
+            color: orange;
+            text-decoration: none;
+        }
+
+        .form .liw {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        .icons {
+            display: flex;
+            justify-content: center;
+        }
+
+        .icons a {
+            margin: 0 10px;
+            color: white;
+            font-size: 24px;
+            transition: color 0.3s ease;
+        }
+
+        .icons a:hover {
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <h2 class="logo">WOMENCARE</h2>
+            <div class="menu">
+                <ul>
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="search.html">SEARCH</a></li>
+                    <li><a href="explore.html">EXPLORE</a></li>
+                    <li><a href="lifestyle.html">LIFESTYLE</a></li>
+                    <li><a href="dashboard.html">DASHBOARD</a></li>
+
+
+                    
+                </ul>
+            </div>
+            <div class="search">
+                <input class="srch" type="search" placeholder="Type to text">
+                <button class="btn">Search</button>
+            </div>
+        </div>
+
+        <div class="content">
+            <h1>PCOD &<br><span>(POLYCYSTIC OVARIAN DISEASE)</span></h1>
+            <p>PCOD is often caused by a combination of hormonal imbalance and genetic tendencies.
+                Treatments for PCOD can include: Diet and lifestyle modifications, Medications, Hormonal tablets,
+                Procedures like laparoscopy and IUI, and IVF.
+            </p>
+        </div>
+
+        <div class="form-container">
+            <div class="form login-form active">
+                <h2>LOGIN HERE</h2>
+                <input type="email" name="email" placeholder="Enter Email Here">
+                <input type="password" name="password" placeholder="Enter Password Here">
+                <button class="btnn">LOGIN</button>
+                <p class="link">Don't have an account?<br><a href="#" onclick="toggleForms('signup')">Signup here</a></p>
+                <p class="liw">Log in with</p>
+
+            <div class="form signup-form">
+                <h2>SIGNUP HERE</h2>
+                <input type="text" name="name" placeholder="Enter Name Here">
+                <input type="email" name="email" placeholder="Enter Email Here">
+                <input type="password" name="password" placeholder="Enter Password Here">
+                <button class="btnn">SIGNUP</button>
+                <p class="link">Already have an account?<br><a href="#" onclick="toggleForms('login')">Login here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script>
+        function toggleForms(formType) {
+            const loginForm = document.querySelector('.login-form');
+            const signupForm = document.querySelector('.signup-form');
+
+            if (formType === 'signup') {
+                loginForm.classList.remove('active');
+                signupForm.classList.add('active');
+            } else {
+                signupForm.classList.remove('active');
+                loginForm.classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>+
